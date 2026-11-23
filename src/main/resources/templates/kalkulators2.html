@@ -19,34 +19,31 @@
 
             <div class="card">
 
-                <div class="icon">✦</div>
-
-                <div class="result" th:if="${result != null}">
-                    <div class="result-icon">✓</div>
-                    <h2 th:text="${result}"></h2>
-                </div>
-
-                <p class="subtitle">
-                    Lūdzu ievadi savu vārdu.
-                </p>
+                <div class="icon">Kalkulators</div>
 
                 <form th:action="@{/kalkulators}" method="post">
 
                     <label for="pirmaisSkaitlis">Ievadi pirmo skaitli</label>
                     <input id="pirmaisSkaitlis" type="number" name="pirmaisSkaitlis">
+                    <label for="darbiba">Izvēlies darbību</label>
                     <select id="darbiba" name="darbiba">
-                        <option value="/">/</option>
-                        <option value="*">*</option>
-                        <option value="+">+</option>
-                        <option value="-">-</option>
+                        <option value="/" style="color:black;">/</option>
+                        <option value="*" style="color:black;">*</option>
+                        <option value="+" style="color:black;">+</option>
+                        <option value="-" style="color:black;">-</option>
                     </select>
                     <label for="otraisSkaitlis">Ievadi otro skaitli</label>
                     <input id="otraisSkaitlis" type="number" name="otraisSkaitlis">
 
                     <button type="submit">
-                        Nosūtīt
+                        Aprēķināt
                         <span>→</span>
                     </button>
+
+                    <div class="result" th:if="${result != null}">
+                        <p>Rezultāts: </p>
+                        <h2 th:text="${result}"></h2>
+                    </div>
 
                 </form>
 

@@ -16,7 +16,6 @@ public class MainController {
         return "index";
     }
 
-
     @GetMapping("/hello")
     public String helloPage() {
         return "hello";
