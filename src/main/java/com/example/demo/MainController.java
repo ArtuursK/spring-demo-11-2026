@@ -10,6 +10,24 @@ import java.time.LocalDateTime;
 public class MainController {
 
 
+    @GetMapping("/eksp")
+    public String iegut_vietni_eksperiments() {
+        return "eksperiments";
+    }
+
+    @PostMapping("/trauki/mercilindrs")
+    public String mercilindrs(Model model) {
+        //System.out.println("_________ UZSPIEDU UZ MERCILINDRU __________");
+        model.addAttribute("traukaNosaukums", "mercilindrs");
+        return "eksperiments";
+    }
+    @PostMapping("/trauki/merkolba")
+    public String merkolba(Model model) {
+
+        model.addAttribute("traukaNosaukums", "merkolba");
+        return "eksperiments";
+    }
+
     @RequestMapping(value = "/abc", method = RequestMethod.GET)
     public String indexPage() {
         System.out.println("Esmu iekšā /abc");

@@ -24,7 +24,7 @@
                 <form th:action="@{/kalkulators}" method="post">
 
                     <label for="pirmaisSkaitlis">Ievadi pirmo skaitli</label>
-                    <input id="pirmaisSkaitlis" type="number" name="pirmaisSkaitlis">
+                    <input id="pirmaisSkaitlis" type="number" name="pirmaisSkaitlis" required>
                     <label for="darbiba">Izvēlies darbību</label>
                     <select id="darbiba" name="darbiba">
                         <option value="/" style="color:black;">/</option>
@@ -33,7 +33,7 @@
                         <option value="-" style="color:black;">-</option>
                     </select>
                     <label for="otraisSkaitlis">Ievadi otro skaitli</label>
-                    <input id="otraisSkaitlis" type="number" name="otraisSkaitlis">
+                    <input id="otraisSkaitlis" type="number" name="otraisSkaitlis" required>
 
                     <button type="submit">
                         Aprēķināt

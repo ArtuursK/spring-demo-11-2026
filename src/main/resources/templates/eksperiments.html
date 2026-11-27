@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Eksperiments</title>
+
+    <style>
+
+        body {
+            background-image: url('/images/chem.jpg');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+        }
+
+        .mercilindrs {
+            position: absolute;
+            left: 51%;
+            top: 30%;
+            width: 5%;
+            height: 35%;
+            background: rgba(255, 255, 255, 0.2);
+            /*border: none;*/
+        }
+
+        .merkolba {
+            position: absolute;
+            left: 18%;
+            top: 45%;
+            width: 5%;
+            height: 30%;
+            background: rgba(255, 255, 255, 0.2);
+            /*border: none;*/
+        }
+
+        .pazinojums {
+            color: white;
+            background: black;
+            align-items: center;
+            z-index: 5;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Parādīt atbildi no servera -->
+    <div class="pazinojums" th:if="${traukaNosaukums != null}">
+        <p>Trauka nosaukums</p>
+        <h3 th:text="${traukaNosaukums}"></h3>
+    </div>
+<!--    <img style="width:10%;" th:src="@{/images/logo.png}">-->
+    <form th:action="@{/trauki/mercilindrs}" method="post">
+        <button class="mercilindrs" type="submit"></button>
+    </form>
+    <form th:action="@{/trauki/merkolba}" method="post">
+        <button class="merkolba" type="submit"></button>
+    </form>
+
+
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+    <p>............</p>
+
+</body>
+</html>
